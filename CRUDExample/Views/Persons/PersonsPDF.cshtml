@@ -1,0 +1,98 @@
+﻿@model IEnumerable<PersonResponse>
+
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Persons</title>
+    <style>
+        body {
+            margin: 0;
+            color: #172b42;
+            font: 11pt/1.35 Arial, "Segoe UI", sans-serif;
+        }
+
+        h1 {
+            margin: 0 0 14px;
+            font-size: 22pt;
+        }
+
+        table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+
+        thead {
+            display: table-header-group;
+        }
+
+        tr {
+            page-break-inside: avoid;
+        }
+
+        th, td {
+            padding: 7px 6px;
+            border: 1px solid #cbd5e1;
+            text-align: left;
+            vertical-align: top;
+            word-wrap: break-word;
+        }
+
+        th {
+            background: #eaf0f7;
+        }
+
+        td {
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+    <h1>Persons</h1>
+    <table>
+        <colgroup>
+            <col style="width:15%" />
+            <col style="width:23%" />
+            <col style="width:12%" />
+            <col style="width:5%" />
+            <col style="width:8%" />
+            <col style="width:10%" />
+            <col style="width:15%" />
+            <col style="width:12%" />
+        </colgroup>
+        <thead>
+            <tr>
+                <th scope="col">Person Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Date of Birth</th>
+                <th scope="col">Age</th>
+                <th scope="col">Gender</th>
+                <th scope="col">Country</th>
+                <th scope="col">Address</th>
+                <th scope="col">Receive News Letters</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (PersonResponse person in Model)
+            {
+                <tr>
+                    <td dir="auto">@person.PersonName</td>
+                    <td>@person.Email</td>
+                    <td>@person.DateOfBirth?.ToString("dd MMM yyyy")</td>
+                    <td>@person.Age</td>
+                    <td>@person.Gender</td>
+                    <td dir="auto">@person.Country</td>
+                    <td dir="auto">@person.Address</td>
+                    <td>@person.ReceiveNewsLetters</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</body>
+</html>
+

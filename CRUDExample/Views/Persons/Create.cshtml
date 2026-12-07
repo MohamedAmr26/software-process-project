@@ -1,0 +1,81 @@
+@model PersonAddRequest
+
+@{
+    ViewBag.Title = "Add person";
+}
+
+<section class="detail-page">
+    <a class="back-link" asp-controller="Persons" asp-action="Index"><span aria-hidden="true">←</span> Back to people</a>
+    <h1>Add person</h1>
+
+    <form class="form-panel" asp-controller="Persons" asp-action="Create" method="post">
+        <div asp-validation-summary="ModelOnly" class="notice notice-error"></div>
+
+        <div class="form-grid">
+            <div class="field">
+                <label asp-for="PersonName">Full name</label>
+                <input asp-for="PersonName" autocomplete="name" />
+                <span class="field-error" asp-validation-for="PersonName"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="Email">Email address</label>
+                <input asp-for="Email" type="email" autocomplete="email" />
+                <span class="field-error" asp-validation-for="Email"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="DateOfBirth">Date of birth</label>
+                <input asp-for="DateOfBirth" type="date" asp-format="{0:yyyy-MM-dd}" autocomplete="bday" />
+                <span class="field-error" asp-validation-for="DateOfBirth"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="CountryID">Country</label>
+                <select asp-for="CountryID" asp-items="ViewBag.Countries">
+                    <option value="">Select a country</option>
+                </select>
+                <span class="field-error" asp-validation-for="CountryID"></span>
+            </div>
+
+            <fieldset class="choice-field field-wide">
+                <legend>Gender</legend>
+                <div class="choice-options">
+                    @foreach (var gender in Enum.GetNames<GenderOptions>())
+                    {
+                        <label class="choice" for="gender-@gender">
+                            <input type="radio" asp-for="Gender" value="@gender" id="gender-@gender" />
+                            <span>@gender</span>
+                        </label>
+                    }
+                </div>
+                <span class="field-error" asp-validation-for="Gender"></span>
+            </fieldset>
+
+            <div class="field field-wide">
+                <label asp-for="Address">Address</label>
+                <textarea asp-for="Address" rows="3" autocomplete="street-address"></textarea>
+                <span class="field-error" asp-validation-for="Address"></span>
+            </div>
+
+            <div class="field field-wide">
+                <label class="checkbox-label" asp-for="ReceiveNewsLetters">
+                    <input asp-for="ReceiveNewsLetters" />
+                    <span>Subscribe to the newsletter</span>
+                </label>
+                <span class="field-error" asp-validation-for="ReceiveNewsLetters"></span>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <a class="button button-secondary" asp-controller="Persons" asp-action="Index">Cancel</a>
+            <button class="button button-primary" type="submit">Add person</button>
+        </div>
+    </form>
+</section>
+
+@section scripts {
+    <script src="~/jquery.min.js" asp-append-version="true"></script>
+    <script src="~/jquery.validate.min.js" asp-append-version="true"></script>
+    <script src="~/jquery.validate.unobtrusive.min.js" asp-append-version="true"></script>
+}

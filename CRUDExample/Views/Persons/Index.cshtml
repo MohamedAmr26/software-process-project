@@ -1,0 +1,135 @@
+@model IEnumerable<PersonResponse>
+
+@{
+    ViewBag.Title = "People";
+    var people = Model.ToArray();
+    var searchFields = (IReadOnlyDictionary<string, string>)ViewBag.SearchFields;
+    var hasSearch = !string.IsNullOrWhiteSpace((string?)ViewBag.CurrentSearchString);
+    var columns = new (string Key, string Label)[]
+    {
+        (nameof(PersonResponse.PersonName), "Name"),
+        (nameof(PersonResponse.Email), "Email"),
+        (nameof(PersonResponse.DateOfBirth), "Date of birth"),
+        (nameof(PersonResponse.Age), "Age"),
+        (nameof(PersonResponse.Gender), "Gender"),
+        (nameof(PersonResponse.Country), "Country"),
+        (nameof(PersonResponse.Address), "Address"),
+        (nameof(PersonResponse.ReceiveNewsLetters), "Newsletter")
+    };
+}
+
+<header class="directory-heading">
+    <div>
+        <h1>People</h1>
+        <p class="record-count">@(people.Length == 1 ? "1 person" : $"{people.Length} people")</p>
+    </div>
+    <div class="header-actions">
+        <details class="export-menu">
+            <summary class="button button-secondary">Export <span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="export-options">
+                <li><a asp-controller="Persons" asp-action="PersonsPDF">Download PDF</a></li>
+                <li><a asp-controller="Persons" asp-action="PersonsCSV">Download CSV</a></li>
+                <li><a asp-controller="Persons" asp-action="PersonsExcel">Download Excel</a></li>
+            </ul>
+        </details>
+        <a class="button button-primary" asp-controller="Persons" asp-action="Create">
+            <span class="plus-icon" aria-hidden="true">+</span> Add person
+        </a>
+    </div>
+</header>
+
+<section class="directory-panel" aria-label="People directory">
+    <form class="directory-filters" asp-controller="Persons" asp-action="Index" method="get" role="search">
+        <div class="field">
+            <label for="searchBy">Search by</label>
+            <select id="searchBy" name="searchBy">
+                @foreach (var field in searchFields)
+                {
+                    <option value="@field.Key" selected="@(field.Key == (string?)ViewBag.CurrentSearchBy)">@field.Value</option>
+                }
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="searchString">Search contacts</label>
+            <input id="searchString" name="searchString" type="search" placeholder="Enter a search term"
+                   value="@ViewBag.CurrentSearchString" />
+        </div>
+
+        <div class="filter-actions">
+            <button type="submit" class="button button-primary">Search</button>
+            <a asp-controller="Persons" asp-action="Index" class="button button-quiet">Clear</a>
+        </div>
+    </form>
+
+    @if (people.Length == 0)
+    {
+        <div class="empty-state">
+            <h2>@(hasSearch ? "No matching people" : "No people yet")</h2>
+            @if (hasSearch)
+            {
+                <a asp-controller="Persons" asp-action="Index">Clear the search</a>
+            }
+            else
+            {
+                <a asp-controller="Persons" asp-action="Create">Add a person</a>
+            }
+        </div>
+    }
+    else
+    {
+        <p class="scroll-hint" id="people-scroll-hint">Scroll sideways to see all columns and actions.</p>
+        <div class="table-scroll" role="region" aria-label="Contacts" aria-describedby="people-scroll-hint" tabindex="0">
+            <table class="people-table">
+                <thead>
+                    <tr>
+                        @foreach (var column in columns)
+                        {
+                            @await Html.PartialAsync("_GridColumnHeader", new ViewDataDictionary(ViewData)
+                            {
+                                ["ColumnName"] = column.Key,
+                                ["DisplayName"] = column.Label
+                            })
+                        }
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var person in people)
+                    {
+                        var name = string.IsNullOrWhiteSpace(person.PersonName) ? "Unnamed" : person.PersonName.Trim();
+                        var initial = System.Globalization.StringInfo.GetNextTextElement(name).ToUpperInvariant();
+
+                        <tr>
+                            <th scope="row">
+                                <div class="person-name">
+                                    <span class="person-initial" aria-hidden="true">@initial</span>
+                                    <span>@name</span>
+                                </div>
+                            </th>
+                            <td class="contact-email">@(person.Email ?? "—")</td>
+                            <td class="keep-together">@(person.DateOfBirth?.ToString("dd MMM yyyy") ?? "—")</td>
+                            <td class="tabular">@(person.Age?.ToString() ?? "—")</td>
+                            <td>@(string.IsNullOrWhiteSpace(person.Gender) ? "—" : person.Gender)</td>
+                            <td>@(person.Country ?? "—")</td>
+                            <td class="contact-address">@(string.IsNullOrWhiteSpace(person.Address) ? "—" : person.Address)</td>
+                            <td>
+                                <span class="newsletter @(person.ReceiveNewsLetters ? "newsletter-on" : "")">
+                                    @(person.ReceiveNewsLetters ? "Yes" : "No")
+                                </span>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <a asp-controller="Persons" asp-action="Edit" asp-route-personID="@person.PersonID"
+                                       aria-label="Edit @name">Edit</a>
+                                    <a class="danger-link" asp-controller="Persons" asp-action="Delete" asp-route-personID="@person.PersonID"
+                                       aria-label="Delete @name">Delete</a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</section>

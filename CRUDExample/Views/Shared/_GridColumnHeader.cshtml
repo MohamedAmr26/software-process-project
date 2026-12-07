@@ -1,0 +1,18 @@
+@{
+    var column = (string?)ViewData["ColumnName"];
+    var currentSort = (string?)ViewData["CurrentSortBy"];
+    var isSorted = currentSort == column;
+    var isDescending = (string?)ViewData["CurrentSortOrder"] == nameof(SortOrderOptions.DESC);
+    var nextOrder = isSorted && !isDescending ? nameof(SortOrderOptions.DESC) : nameof(SortOrderOptions.ASC);
+    var sortState = isSorted ? (isDescending ? "descending" : "ascending") : null;
+    var indicator = isSorted ? (isDescending ? "↓" : "↑") : "↕";
+}
+
+<th scope="col" aria-sort="@sortState">
+    <a class="sort-link" asp-controller="Persons" asp-action="Index"
+       asp-route-searchBy="@ViewData["CurrentSearchBy"]"
+       asp-route-searchString="@ViewData["CurrentSearchString"]"
+       asp-route-sortBy="@column" asp-route-sortOrder="@nextOrder">
+        @ViewData["DisplayName"] <span class="sort-indicator" aria-hidden="true">@indicator</span>
+    </a>
+</th>

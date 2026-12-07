@@ -1,0 +1,30 @@
+@{
+    ViewBag.Title = "Import countries";
+}
+
+<section class="detail-page detail-page-narrow">
+    <h1>Import countries</h1>
+
+    <form class="form-panel" asp-controller="Countries" asp-action="UploadFromExcel" method="post" enctype="multipart/form-data">
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <p class="notice notice-error" role="alert">@ViewBag.ErrorMessage</p>
+        }
+        @if (ViewBag.Message != null)
+        {
+            <p class="notice notice-success" role="status">@ViewBag.Message</p>
+        }
+
+        <div class="field">
+            <label for="excelFile">Excel workbook</label>
+            <p class="field-help" id="excelFile-help">
+                Use an .xlsx file with a sheet named <strong>Countries</strong>. Put country names in the first column, below the header.
+            </p>
+            <input id="excelFile" name="excelFile" type="file" accept=".xlsx" aria-describedby="excelFile-help" required />
+        </div>
+
+        <div class="form-actions">
+            <button class="button button-primary" type="submit">Upload workbook</button>
+        </div>
+    </form>
+</section>

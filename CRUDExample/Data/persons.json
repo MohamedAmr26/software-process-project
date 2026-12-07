@@ -1,0 +1,62 @@
+[
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028001",
+    "PersonName": "Mariam Adel",
+    "Email": "mariam.adel@example.com",
+    "DateOfBirth": "1998-05-12T00:00:00",
+    "Gender": "Female",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c001",
+    "Address": "Cairo",
+    "ReceiveNewsLetters": true
+  },
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028002",
+    "PersonName": "Omar Hassan",
+    "Email": "omar.hassan@example.com",
+    "DateOfBirth": "1996-11-03T00:00:00",
+    "Gender": "Male",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c001",
+    "Address": "Alexandria",
+    "ReceiveNewsLetters": false
+  },
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028003",
+    "PersonName": "Lina Nasser",
+    "Email": "lina.nasser@example.com",
+    "DateOfBirth": "2000-02-24T00:00:00",
+    "Gender": "Female",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c002",
+    "Address": "Amman",
+    "ReceiveNewsLetters": true
+  },
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028004",
+    "PersonName": "Youssef Amrani",
+    "Email": "youssef.amrani@example.com",
+    "DateOfBirth": "1997-08-09T00:00:00",
+    "Gender": "Male",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c003",
+    "Address": "Rabat",
+    "ReceiveNewsLetters": false
+  },
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028005",
+    "PersonName": "Nour Mansour",
+    "Email": "nour.mansour@example.com",
+    "DateOfBirth": "1999-06-18T00:00:00",
+    "Gender": "Other",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c004",
+    "Address": "Tunis",
+    "ReceiveNewsLetters": true
+  },
+  {
+    "PersonID": "28c9ed40-4c70-4603-a124-96fc32028006",
+    "PersonName": "Salma Fawzy",
+    "Email": "salma.fawzy@example.com",
+    "DateOfBirth": "2001-01-30T00:00:00",
+    "Gender": "Female",
+    "CountryID": "f6cfe315-4cae-4ca0-b6a6-1316c670c001",
+    "Address": "Giza",
+    "ReceiveNewsLetters": false
+  }
+]

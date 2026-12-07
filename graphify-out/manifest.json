@@ -1,0 +1,297 @@
+{
+  ".vs/CRUDSolution/v18/DocumentLayout.json": {
+    "mtime": 1796665413.5474997,
+    "seen": 1796665414.3276734,
+    "ast_hash": "8df629a9dbcec286aae7ffe4e01e191d",
+    "semantic_hash": "8df629a9dbcec286aae7ffe4e01e191d",
+    "ast_empty": true
+  },
+  "CRUDExample/Controllers/CountriesController.cs": {
+    "mtime": 1796666000.1157608,
+    "seen": 1796666230.5758646,
+    "ast_hash": "eb8b9b8f9b6f643712c475b27f4ba55c",
+    "semantic_hash": "eb8b9b8f9b6f643712c475b27f4ba55c"
+  },
+  "CRUDExample/Controllers/PersonsController.cs": {
+    "mtime": 1796665952.246091,
+    "seen": 1796666230.5761425,
+    "ast_hash": "9c2f45ae4a9d02a374e124b150868c84",
+    "semantic_hash": "9c2f45ae4a9d02a374e124b150868c84"
+  },
+  "CRUDExample/Program.cs": {
+    "mtime": 1796665952.2510886,
+    "seen": 1796666230.577361,
+    "ast_hash": "0105cf85324bb7b5a11fb14ee2d2151b",
+    "semantic_hash": "0105cf85324bb7b5a11fb14ee2d2151b"
+  },
+  "CRUDExample/Properties/launchSettings.json": {
+    "mtime": 1796665401.1734707,
+    "seen": 1796665414.3306441,
+    "ast_hash": "5c3feba92d674214ac42aae2cf3f6e07",
+    "semantic_hash": "5c3feba92d674214ac42aae2cf3f6e07",
+    "ast_empty": true
+  },
+  "CRUDExample/Views/Countries/UploadFromExcel.cshtml": {
+    "mtime": 1796663814.0215747,
+    "seen": 1796664016.2269268,
+    "ast_hash": "cb3f9f15f6139ffdfce2e4cc83ce4950",
+    "semantic_hash": "cb3f9f15f6139ffdfce2e4cc83ce4950"
+  },
+  "CRUDExample/Views/Persons/Create.cshtml": {
+    "mtime": 1796663814.0190563,
+    "seen": 1796664016.227069,
+    "ast_hash": "76227010a4957f79e5e9058960d9ca59",
+    "semantic_hash": "76227010a4957f79e5e9058960d9ca59"
+  },
+  "CRUDExample/Views/Persons/Delete.cshtml": {
+    "mtime": 1796663814.020566,
+    "seen": 1796664016.227194,
+    "ast_hash": "1ffac3540902c5ad5fb6e22824c253b2",
+    "semantic_hash": "1ffac3540902c5ad5fb6e22824c253b2"
+  },
+  "CRUDExample/Views/Persons/Edit.cshtml": {
+    "mtime": 1796663814.0195606,
+    "seen": 1796664016.2273338,
+    "ast_hash": "d037273278876d1237c63da8f67c474b",
+    "semantic_hash": "d037273278876d1237c63da8f67c474b"
+  },
+  "CRUDExample/Views/Persons/Index.cshtml": {
+    "mtime": 1796663776.606832,
+    "seen": 1796664016.227467,
+    "ast_hash": "b435aae6e657dad4b85a37c6d64491a0",
+    "semantic_hash": "b435aae6e657dad4b85a37c6d64491a0"
+  },
+  "CRUDExample/Views/Persons/PersonsPDF.cshtml": {
+    "mtime": 1796665907.4030712,
+    "seen": 1796666230.5803316,
+    "ast_hash": "74afa82a63d5f1f106998055cd0305de",
+    "semantic_hash": "74afa82a63d5f1f106998055cd0305de"
+  },
+  "CRUDExample/Views/Shared/_GridColumnHeader.cshtml": {
+    "mtime": 1796663776.606832,
+    "seen": 1796664016.2278771,
+    "ast_hash": "37601284b7aa080d1e98143b731c3205",
+    "semantic_hash": "37601284b7aa080d1e98143b731c3205"
+  },
+  "CRUDExample/Views/Shared/_Layout.cshtml": {
+    "mtime": 1796663776.605826,
+    "seen": 1796664016.228026,
+    "ast_hash": "f235db93e4b179d41131ea4a319709c8",
+    "semantic_hash": "f235db93e4b179d41131ea4a319709c8"
+  },
+  "CRUDExample/Views/_ViewImports.cshtml": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.4924068,
+    "ast_hash": "869fcb3ce7926b731de2ac634ff2a66b",
+    "semantic_hash": "869fcb3ce7926b731de2ac634ff2a66b"
+  },
+  "CRUDExample/Views/_ViewStart.cshtml": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.4925425,
+    "ast_hash": "fc21d2409d7dd8f3e5b1fd965952ca00",
+    "semantic_hash": "fc21d2409d7dd8f3e5b1fd965952ca00"
+  },
+  "CRUDExample/appsettings.Development.json": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.49267,
+    "ast_hash": "477a525a47fc9bdbbf94690e6633d843",
+    "semantic_hash": "477a525a47fc9bdbbf94690e6633d843",
+    "ast_empty": true
+  },
+  "CRUDExample/appsettings.json": {
+    "mtime": 1796666000.1440659,
+    "seen": 1796666230.582371,
+    "ast_hash": "efd1d015d18e3880c18408f4a0eb4447",
+    "semantic_hash": "efd1d015d18e3880c18408f4a0eb4447",
+    "ast_empty": true
+  },
+  "CRUDExample/wwwroot/jquery.min.js": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.4926805,
+    "ast_hash": "8fb8fee4fcc3cc86ff6c724154c49c42",
+    "semantic_hash": "8fb8fee4fcc3cc86ff6c724154c49c42"
+  },
+  "CRUDExample/wwwroot/jquery.validate.min.js": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.492817,
+    "ast_hash": "fe79875178f26538388850ac25659596",
+    "semantic_hash": "fe79875178f26538388850ac25659596"
+  },
+  "CRUDExample/wwwroot/jquery.validate.unobtrusive.min.js": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.492953,
+    "ast_hash": "bcb3c574738ed76f89c58116f9486893",
+    "semantic_hash": "bcb3c574738ed76f89c58116f9486893"
+  },
+  "CRUDSolution.sln": {
+    "mtime": 1796665401.172482,
+    "seen": 1796665414.3397236,
+    "ast_hash": "95ae8211d484d0c4d832c0d31993126e",
+    "semantic_hash": "95ae8211d484d0c4d832c0d31993126e"
+  },
+  "CRUDTests/CountriesServiceTest.cs": {
+    "mtime": 1796665570.7808132,
+    "seen": 1796665591.4744558,
+    "ast_hash": "46bb794ff47006a1eb6ecbfb2c7e80a7",
+    "semantic_hash": "46bb794ff47006a1eb6ecbfb2c7e80a7"
+  },
+  "CRUDTests/PersonsServiceTest.cs": {
+    "mtime": 1796665570.7784193,
+    "seen": 1796665591.4744601,
+    "ast_hash": "244db656f52fdb20683b524908d267db",
+    "semantic_hash": "244db656f52fdb20683b524908d267db"
+  },
+  "Entities/Country.cs": {
+    "mtime": 1796664534.138121,
+    "seen": 1796664780.8989842,
+    "ast_hash": "ad244cc5f57254be73f5b4d82016d791",
+    "semantic_hash": "ad244cc5f57254be73f5b4d82016d791"
+  },
+  "Entities/Entities.csproj": {
+    "mtime": 1796664623.7311697,
+    "seen": 1796664780.8994493,
+    "ast_hash": "9b5d703defaa034d814e5c36b1deed3e",
+    "semantic_hash": "9b5d703defaa034d814e5c36b1deed3e"
+  },
+  "Entities/Person.cs": {
+    "mtime": 1796664927.4412746,
+    "seen": 1796665058.6422675,
+    "ast_hash": "ce04ff94346d06b97e2876665bbdd186",
+    "semantic_hash": "ce04ff94346d06b97e2876665bbdd186"
+  },
+  "ServiceContracts/DTO/CountryAddRequest.cs": {
+    "mtime": 1796665570.7862399,
+    "seen": 1796665591.4751706,
+    "ast_hash": "ad300d801836f25b66491d42f0058bc3",
+    "semantic_hash": "ad300d801836f25b66491d42f0058bc3"
+  },
+  "ServiceContracts/DTO/CountryResponse.cs": {
+    "mtime": 1796665570.7848537,
+    "seen": 1796665591.475175,
+    "ast_hash": "4d991ef2d14b66ef4231e5a7a3d527c4",
+    "semantic_hash": "4d991ef2d14b66ef4231e5a7a3d527c4"
+  },
+  "ServiceContracts/DTO/PersonAddRequest.cs": {
+    "mtime": 1796665570.7848537,
+    "seen": 1796665591.475178,
+    "ast_hash": "98478e1d0a037df7dd098082562286d5",
+    "semantic_hash": "98478e1d0a037df7dd098082562286d5"
+  },
+  "ServiceContracts/DTO/PersonResponse.cs": {
+    "mtime": 1796665988.0895464,
+    "seen": 1796666230.58677,
+    "ast_hash": "17023d49401fceacc17d826fc8fc430d",
+    "semantic_hash": "17023d49401fceacc17d826fc8fc430d"
+  },
+  "ServiceContracts/DTO/PersonUpdateRequest.cs": {
+    "mtime": 1796665570.7833977,
+    "seen": 1796665591.4751842,
+    "ast_hash": "3769273668cd767c4a33d47c45de3197",
+    "semantic_hash": "3769273668cd767c4a33d47c45de3197"
+  },
+  "ServiceContracts/Enums/GenderOptions.cs": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.4974446,
+    "ast_hash": "bcda6c27aafb92667b143d01bf6403ae",
+    "semantic_hash": "bcda6c27aafb92667b143d01bf6403ae"
+  },
+  "ServiceContracts/Enums/SortOrderOptions.cs": {
+    "mtime": 1796649206.0,
+    "seen": 1796663320.4975564,
+    "ast_hash": "443cde82eae639bbdf30edf7b9d78a1a",
+    "semantic_hash": "443cde82eae639bbdf30edf7b9d78a1a"
+  },
+  "ServiceContracts/ICountriesService.cs": {
+    "mtime": 1796665570.7819717,
+    "seen": 1796665591.4757414,
+    "ast_hash": "59ae7cdd7e23fa1af682c8cc08d47d6d",
+    "semantic_hash": "59ae7cdd7e23fa1af682c8cc08d47d6d"
+  },
+  "ServiceContracts/IPersonsService.cs": {
+    "mtime": 1796665570.7819717,
+    "seen": 1796665591.4757452,
+    "ast_hash": "fc599bef126b256e39d61581cf4a67ca",
+    "semantic_hash": "fc599bef126b256e39d61581cf4a67ca"
+  },
+  "ServiceContracts/ServiceContracts.csproj": {
+    "mtime": 1796665988.0935771,
+    "seen": 1796666230.5891747,
+    "ast_hash": "0ac76fb988cbf5acf972dd11d446d76b",
+    "semantic_hash": "0ac76fb988cbf5acf972dd11d446d76b"
+  },
+  "Services/CountriesService.cs": {
+    "mtime": 1796666177.290625,
+    "seen": 1796666230.5896153,
+    "ast_hash": "08ae76fc906940a4e3ac2693bf6d5c95",
+    "semantic_hash": "08ae76fc906940a4e3ac2693bf6d5c95"
+  },
+  "Services/Helpers/ValidationHelper.cs": {
+    "mtime": 1796665570.7794178,
+    "seen": 1796665591.4765425,
+    "ast_hash": "c8c45e3edd9a34e407a928a6086bfa37",
+    "semantic_hash": "c8c45e3edd9a34e407a928a6086bfa37"
+  },
+  "Services/PersonsService.cs": {
+    "mtime": 1796665952.2630956,
+    "seen": 1796666230.5902197,
+    "ast_hash": "930f3b2742334b5b230c1d9b98f3c2d0",
+    "semantic_hash": "930f3b2742334b5b230c1d9b98f3c2d0"
+  },
+  "Services/Services.csproj": {
+    "mtime": 1796666000.1201894,
+    "seen": 1796666230.5904663,
+    "ast_hash": "07c9a7abdfb93114c550493ab8bf54c6",
+    "semantic_hash": "07c9a7abdfb93114c550493ab8bf54c6"
+  },
+  ".vs/CRUDSolution/v18/DocumentLayout.backup.json": {
+    "mtime": 1796665403.540541,
+    "seen": 1796665414.327664,
+    "ast_hash": "f8ac7be556f56e8f069b1e951dcb8a05",
+    "semantic_hash": "f8ac7be556f56e8f069b1e951dcb8a05",
+    "ast_empty": true
+  },
+  "Services/ContactStore.cs": {
+    "mtime": 1796666042.7203784,
+    "seen": 1796666230.5893874,
+    "ast_hash": "f66ae4cbf5dd7960843fab5865651ae7",
+    "semantic_hash": "f66ae4cbf5dd7960843fab5865651ae7"
+  },
+  "CRUDExample/Data/countries.json": {
+    "mtime": 1796664927.4391317,
+    "seen": 1796665058.637009,
+    "ast_hash": "cb5391509a499e8594151e2472b480d2",
+    "semantic_hash": "cb5391509a499e8594151e2472b480d2",
+    "ast_empty": true
+  },
+  "CRUDExample/Data/persons.json": {
+    "mtime": 1796664927.4371316,
+    "seen": 1796665058.6370118,
+    "ast_hash": "3e64c8094cedc4ead54a6bffa134d434",
+    "semantic_hash": "3e64c8094cedc4ead54a6bffa134d434",
+    "ast_empty": true
+  },
+  "CRUDExample/ContactDirectory.Web.csproj": {
+    "mtime": 1796664952.1694613,
+    "seen": 1796665414.3276772,
+    "ast_hash": "1953d4de078ba61eb19c7fc906319f59",
+    "semantic_hash": "1953d4de078ba61eb19c7fc906319f59"
+  },
+  "CRUDTests/ContactDirectory.Tests.csproj": {
+    "mtime": 1796664623.7479327,
+    "seen": 1796665414.3401084,
+    "ast_hash": "ca1fce9e88af690a2dc96c01e6da8b1c",
+    "semantic_hash": "ca1fce9e88af690a2dc96c01e6da8b1c"
+  },
+  "CRUDTests/DirectoryRegressionTests.cs": {
+    "mtime": 1796666006.1650648,
+    "seen": 1796666230.5839565,
+    "ast_hash": "83a65ee1c050cbc3e094e142405eaff9",
+    "semantic_hash": "83a65ee1c050cbc3e094e142405eaff9"
+  },
+  "Services/Helpers/XlsxWorkbook.cs": {
+    "mtime": 1796666057.3536663,
+    "seen": 1796666230.5900733,
+    "ast_hash": "61309e9578a71531b6b6ccaa7432e249",
+    "semantic_hash": "61309e9578a71531b6b6ccaa7432e249"
+  }
+}

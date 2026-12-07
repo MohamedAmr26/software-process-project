@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewBag.Title | Contact Directory</title>
+    <link rel="stylesheet" href="~/Directory.css" asp-append-version="true" />
+</head>
+<body>
+    @{
+        var controller = ViewContext.RouteData.Values["controller"] as string;
+    }
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header class="site-header">
+        <div class="shell site-header-inner">
+            <a class="site-brand" asp-controller="Persons" asp-action="Index">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Contact Directory</span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a asp-controller="Persons" asp-action="Index"
+                   aria-current="@(controller == "Persons" ? "location" : null)">People</a>
+                <a asp-controller="Countries" asp-action="UploadFromExcel"
+                   aria-current="@(controller == "Countries" ? "location" : null)">Import countries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="shell page-content">
+        @RenderBody()
+    </main>
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>

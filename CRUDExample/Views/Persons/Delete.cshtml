@@ -1,0 +1,31 @@
+@model PersonResponse
+
+@{
+    ViewBag.Title = "Delete person";
+}
+
+<section class="detail-page detail-page-narrow">
+    <a class="back-link" asp-controller="Persons" asp-action="Index"><span aria-hidden="true">←</span> Back to people</a>
+    <h1>Delete person</h1>
+
+    <form class="form-panel" asp-controller="Persons" asp-action="Delete" asp-route-personID="@Model.PersonID" method="post">
+        <input type="hidden" asp-for="PersonID" />
+        <div asp-validation-summary="All" class="notice notice-error"></div>
+        <p class="notice notice-error">This permanently removes the contact from the directory.</p>
+        <dl class="contact-details">
+            <div>
+                <dt>Name</dt>
+                <dd>@(Model.PersonName ?? "—")</dd>
+            </div>
+            <div>
+                <dt>Email</dt>
+                <dd>@(Model.Email ?? "—")</dd>
+            </div>
+        </dl>
+
+        <div class="form-actions">
+            <a class="button button-secondary" asp-controller="Persons" asp-action="Index">Cancel</a>
+            <button class="button button-danger" type="submit">Delete person</button>
+        </div>
+    </form>
+</section>
