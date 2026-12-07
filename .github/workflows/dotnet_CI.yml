@@ -26,8 +26,8 @@ jobs:
       run: dotnet test --no-build --verbosity normal
 
     - name: Publish
-      run: dotnet publish -c Release -o ./publish
-
+      run: dotnet publish CRUDExample/ContactDirectory.Web.csproj -c Release -o ./publish
+      
     - name: Upload artifact
       uses: actions/upload-artifact@v4
       with:
