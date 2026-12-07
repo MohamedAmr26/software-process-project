@@ -1,5 +1,5 @@
-name: .NET
-run-name: CI Pipeline
+name: CI Pipeline
+run-name: .NET build, test and upload artifacts
 
 on:
   push:
@@ -24,3 +24,12 @@ jobs:
       run: dotnet build --no-restore
     - name: Test
       run: dotnet test --no-build --verbosity normal
+
+    - name: Publish
+      run: dotnet publish -c Release -o ./publish
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: .net-app
+        path: ./publish
