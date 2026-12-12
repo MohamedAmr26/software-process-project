@@ -1,7 +1,7 @@
 @model IEnumerable<PersonResponse>
 
 @{
-    ViewBag.Title = "People";
+    ViewBag.Title = "Peoples";
     var people = Model.ToArray();
     var searchFields = (IReadOnlyDictionary<string, string>)ViewBag.SearchFields;
     var hasSearch = !string.IsNullOrWhiteSpace((string?)ViewBag.CurrentSearchString);
