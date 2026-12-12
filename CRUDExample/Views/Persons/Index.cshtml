@@ -1,7 +1,7 @@
 @model IEnumerable<PersonResponse>
 
 @{
-    ViewBag.Title = "Peoples";
+    ViewBag.Title = "People";
     var people = Model.ToArray();
     var searchFields = (IReadOnlyDictionary<string, string>)ViewBag.SearchFields;
     var hasSearch = !string.IsNullOrWhiteSpace((string?)ViewBag.CurrentSearchString);
@@ -20,7 +20,7 @@
 
 <header class="directory-heading">
     <div>
-        <h1>People</h1>
+        <h1>Peoples</h1>
         <p class="record-count">@(people.Length == 1 ? "1 person" : $"{people.Length} people")</p>
     </div>
     <div class="header-actions">
